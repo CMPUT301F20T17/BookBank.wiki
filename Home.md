@@ -19,12 +19,12 @@
 
 # 
 ### Project Part 3
-* [Addressing TA Feedback](https://github.com/CMPUT301F20T17/BookBank/wiki/Feedback-from-TA-for-Part-2)
-* Code Base of Prototype
+* [TA Feedback for Part 2](https://github.com/CMPUT301F20T17/BookBank/wiki/Feedback-from-TA-for-Part-2)
+* [Code Base of Prototype](https://github.com/CMPUT301F20T17/BookBank/tree/master/app/src)
 * Code Documentation
 * Test Cases
-* Updated Object-Oriented Design
-* Project Timeline / Release Plan
+* [Updated Object-Oriented Design](https://github.com/CMPUT301F20T17/BookBank/wiki/UML-Diagram)
+* [Project Timeline / Release Plan](https://github.com/CMPUT301F20T17/BookBank/wiki/Part-3-Project-Timeline---Release-Plan)
 
 ***
 

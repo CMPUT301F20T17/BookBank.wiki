@@ -1,0 +1,4 @@
+* All the requirements for Part 2 are met.
+* For the UML and Mockup you can export them to your repo as pdf file (or something else). 
+* Also, update the UML according to your code structure
+* For the Part 3, at least 50% functionality completeness is expected.

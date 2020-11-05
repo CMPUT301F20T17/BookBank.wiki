@@ -19,11 +19,11 @@
 
 # 
 ### Project Part 3
-* Addressing TA Feedback
+* [Addressing TA Feedback](https://github.com/CMPUT301F20T17/BookBank/wiki/Feedback-from-TA-for-Part-2)
 * Code Base of Prototype
 * Code Documentation
 * Test Cases
-* Update Object-Oriented Design
+* Updated Object-Oriented Design
 * Project Timeline / Release Plan
 
 ***

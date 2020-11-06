@@ -1,1 +1,2 @@
-[Click here to see how we created the UMI diagrams](https://miro.com/app/board/o9J_kj6Cp6w=/)
+[Click here to see the UML diagrams](https://miro.com/app/board/o9J_kj6Cp6w=/)
+[Click here to see the UML as a image (Low-res due to Miro and had to stitch it together)](https://github.com/CMPUT301F20T17/BookBank/blob/master/doc/Images/UML.png)

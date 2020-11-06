@@ -1,2 +1,2 @@
 * [Click here to see the whole UI Storyboard](https://miro.com/app/board/o9J_kj5mrfU=/)
-* [Click here for PDF](https://github.com/CMPUT301F20T17/BookBank/blob/master/doc/CMPUT%20301%20UI%20Wireframes(1).pdf)
+* [Click here for PDF](https://github.com/CMPUT301F20T17/BookBank/blob/master/DiagramsDoc/BookBank%20UI%20Wireframes.pdf)

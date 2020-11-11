@@ -1,0 +1,10 @@
+## Tasks:
+1. Mohit: [Scan book for description](https://github.com/CMPUT301F20T17/BookBank/wiki/Requirements-Specifications#us-010201)
+1. Nicholas: [Owner's Notification](https://github.com/CMPUT301F20T17/BookBank/wiki/Requirements-Specifications#us-040301), [Borrower's Notification](https://github.com/CMPUT301F20T17/BookBank/wiki/Requirements-Specifications#us-050301)
+1. Dimitri: 
+1. Brandon: [Requests](https://github.com/CMPUT301F20T17/BookBank/wiki/Requirements-Specifications#requesting)
+1. Phousanak: [Returns](https://github.com/CMPUT301F20T17/BookBank/wiki/Requirements-Specifications#returning)
+1. Victor: [Location](https://github.com/CMPUT301F20T17/BookBank/wiki/Requirements-Specifications#location)
+
+* In-progress: Location, Requesting, Borrowing, Accepting, Returning
+* Implemented: Login, Create Account, User Profile, Searching, Books, Photographs

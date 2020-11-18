@@ -6,5 +6,5 @@
 1. Phousanak: [Returns](https://github.com/CMPUT301F20T17/BookBank/wiki/Requirements-Specifications#returning)
 1. Victor: [Location](https://github.com/CMPUT301F20T17/BookBank/wiki/Requirements-Specifications#location)
 
-* In-progress: Location, Requesting, Borrowing, Accepting, Returning -> Must be finished by Nov 22
+* In-progress: Location, Requesting, Borrowing, Accepting, Returning -> **Started on Nov. 15 & Must be finished by Nov. 22**
 * Implemented: Login, Create Account, User Profile, Searching, Books, Photographs

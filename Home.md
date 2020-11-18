@@ -30,8 +30,8 @@
 
 # 
 ### Project Part 4
-* Addressing TA Feedback
-* Code Base of Prototype
+* [TA Feedback for Part 3](https://github.com/CMPUT301F20T17/BookBank/wiki/Feedback-from-TA-for-Part-3)
+* [Code Base of Prototype](https://github.com/CMPUT301F20T17/BookBank/tree/master/app/src)
 * Code Documentation
 * Test Cases
 * Update Object-Oriented Design

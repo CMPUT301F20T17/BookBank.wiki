@@ -13,7 +13,6 @@
 * [Use Case Specifications](https://github.com/CMPUT301F20T17/BookBank/wiki/Requirements-Specifications)
 * [User Interface Mockup](https://github.com/CMPUT301F20T17/BookBank/wiki/UI-and-Storyboard-Mockup)
 * [Object-Oriented Analysis](https://github.com/CMPUT301F20T17/BookBank/wiki/UML-Diagram)
-* Glossary
 
 ***
 

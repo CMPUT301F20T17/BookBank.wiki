@@ -6,5 +6,5 @@
 1. Phousanak: [Returns](https://github.com/CMPUT301F20T17/BookBank/wiki/Requirements-Specifications#returning), [Test Cases](https://github.com/CMPUT301F20T17/BookBank/tree/master/app/src)
 1. Victor: [Location](https://github.com/CMPUT301F20T17/BookBank/wiki/Requirements-Specifications#location), [Borrowing](https://github.com/CMPUT301F20T17/BookBank/wiki/Requirements-Specifications#borrowing)
 
-* In-progress: Location, Requesting, Borrowing, Accepting, Returning -> 
+* In-progress: Location, Requesting, Borrowing, Accepting, Returning
 * Implemented: Login, Create Account, User Profile, Searching, Books, Photographs

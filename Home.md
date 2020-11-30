@@ -32,7 +32,7 @@
 ### Project Part 4
 * [TA Feedback for Part 3](https://github.com/CMPUT301F20T17/BookBank/wiki/Feedback-from-TA-for-Part-3)
 * [Code Base of Prototype](https://github.com/CMPUT301F20T17/BookBank/tree/master/app/src)
-* [Code Documentation](https://github.com/CMPUT301F20T17/BookBank/tree/master/Java_Doc)
+* [Code Documentation](https://cmput301f20t17.github.io/BookBank/Java_Doc/)
 * Test Cases
 * Update Object-Oriented Design
 * [Update Project Timeline / Release Plan](https://github.com/CMPUT301F20T17/BookBank/wiki/Part-4-Project-Timeline---Release-Plan)

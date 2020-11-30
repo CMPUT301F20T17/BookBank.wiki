@@ -36,6 +36,6 @@
 * Test Cases
 * Update Object-Oriented Design
 * [Update Project Timeline / Release Plan](https://github.com/CMPUT301F20T17/BookBank/wiki/Part-4-Project-Timeline---Release-Plan)
-* Promotional Video
+* [Demo Video](https://www.youtube.com/watch?v=TBg4GNtKQn8)
 
 
